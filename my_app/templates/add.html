@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add New Task</title>
+</head>
+<body>
+<h2>Add New Task</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    Trainer Name: <input type="text" name="Name"><br><br>
+	Course: <input type="text" name="Course"><br><br>
+    Description: <input type="text" name="Description"><br><br>
+
+    <button type="submit">Add</button>
+</form>
+
+</body>
+</html>
